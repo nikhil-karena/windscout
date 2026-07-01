@@ -1,0 +1,17 @@
+# Local data cache (Keep the folder structure, ignore the actual downloaded CSVs)
+data/*.csv
+
+# Python environment and build files
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+env/
+
+# Streamlit-specific runtime configurations
+.streamlit/
+
+# Operating system files
+.DS_Store
+Thumbs.db
