@@ -15,6 +15,8 @@ WindScout automatically fetches, cleans, and visualizes one year of hourly wind 
 - **Engineering Statistics:** Calculates industry-standard metrics (Mean, P25, P75, % above threshold speeds).
 - **Automated Insights:** Generates dynamic, factual observations based on the loaded dataset.
 
+![WindScout Preview](figures/dashboard_snapshot.png)
+
 ## Technology Stack
 - **Python 3.12+**
 - `pandas` & `numpy` - Data Processing
